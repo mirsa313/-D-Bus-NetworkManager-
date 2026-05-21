@@ -1,0 +1,1 @@
+Ошибка: GDBus.Error:org.freedesktop.NetworkManager.Settings.Connection.InvalidProperty: connection.autoconnect: не удалось настроить свойство: connection.autoconnect: свойство с типом «b» не может быть настроено на базе значения с типом «s»

@@ -1,0 +1,1 @@
+Ошибка: GDBus.Error:org.freedesktop.NetworkManager.Settings.InvalidArguments: Unsupported argument 'unknown-key'

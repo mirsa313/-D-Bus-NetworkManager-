@@ -1,0 +1,66 @@
+node /org/freedesktop/NetworkManager/Settings {
+  interface org.freedesktop.DBus.Properties {
+    methods:
+      Get(in  s interface_name,
+          in  s property_name,
+          out v value);
+      GetAll(in  s interface_name,
+             out a{sv} properties);
+      Set(in  s interface_name,
+          in  s property_name,
+          in  v value);
+    signals:
+      PropertiesChanged(s interface_name,
+                        a{sv} changed_properties,
+                        as invalidated_properties);
+    properties:
+  };
+  interface org.freedesktop.DBus.Introspectable {
+    methods:
+      Introspect(out s xml_data);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.DBus.Peer {
+    methods:
+      Ping();
+      GetMachineId(out s machine_uuid);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.NetworkManager.Settings {
+    methods:
+      ListConnections(out ao connections);
+      GetConnectionByUuid(in  s uuid,
+                          out o connection);
+      AddConnection(in  a{sa{sv}} connection,
+                    out o path);
+      AddConnectionUnsaved(in  a{sa{sv}} connection,
+                           out o path);
+      AddConnection2(in  a{sa{sv}} settings,
+                     in  u flags,
+                     in  a{sv} args,
+                     out o path,
+                     out a{sv} result);
+      LoadConnections(in  as filenames,
+                      out b status,
+                      out as failures);
+      ReloadConnections(out b status);
+      SaveHostname(in  s hostname);
+    signals:
+      NewConnection(o connection);
+      ConnectionRemoved(o connection);
+    properties:
+      readonly ao Connections = ['/org/freedesktop/NetworkManager/Settings/1', '/org/freedesktop/NetworkManager/Settings/2', '/org/freedesktop/NetworkManager/Settings/3', '/org/freedesktop/NetworkManager/Settings/4'];
+      readonly s Hostname = 'alt';
+      readonly b CanModify = true;
+  };
+  node 4 {
+  };
+  node 1 {
+  };
+  node 3 {
+  };
+  node 2 {
+  };
+};

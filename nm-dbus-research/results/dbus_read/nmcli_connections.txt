@@ -1,0 +1,5 @@
+NAME                     UUID                                  TYPE      DEVICE  AUTOCONNECT 
+System enp0s3            2e6166d4-2e26-3ed7-6ad6-151328534e1a  ethernet  enp0s3  да          
+lo                       0df57215-d057-4286-b914-d1c804c0026b  loopback  lo      нет         
+Проводное подключение 1  d94fc0d8-9ceb-322c-bce1-188d3df08979  ethernet  --      да          
+Профиль 1                93c04a77-f227-4a08-9436-37f313effbc2  ethernet  --      да          

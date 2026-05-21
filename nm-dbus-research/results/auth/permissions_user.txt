@@ -1,0 +1,33 @@
+===== USER INFO =====
+user
+uid=1000(user) gid=1000(user) группы=1000(user),10(wheel),14(uucp),19(proc),22(cdrom),36(vmusers),71(floppy),80(cdwriter),81(audio),83(radio),100(users),951(usershares),959(camera),965(fuse),978(video),988(vboxsf),989(vboxadd),997(xgrp),998(scanner)
+
+===== SESSION INFO =====
+XDG_SESSION_ID=unset
+SESSION  UID USER SEAT  TTY  STATE  IDLE SINCE
+      3 1000 user seat0 tty2 active no   -
+
+1 sessions listed.
+
+===== NMCLI GENERAL PERMISSIONS =====
+PERMISSION                                                        VALUE 
+org.freedesktop.NetworkManager.checkpoint-rollback                auth  
+org.freedesktop.NetworkManager.enable-disable-connectivity-check  да    
+org.freedesktop.NetworkManager.enable-disable-network             да    
+org.freedesktop.NetworkManager.enable-disable-statistics          да    
+org.freedesktop.NetworkManager.enable-disable-wifi                да    
+org.freedesktop.NetworkManager.enable-disable-wimax               да    
+org.freedesktop.NetworkManager.enable-disable-wwan                да    
+org.freedesktop.NetworkManager.network-control                    да    
+org.freedesktop.NetworkManager.reload                             auth  
+org.freedesktop.NetworkManager.settings.modify.global-dns         auth  
+org.freedesktop.NetworkManager.settings.modify.hostname           auth  
+org.freedesktop.NetworkManager.settings.modify.own                да    
+org.freedesktop.NetworkManager.settings.modify.system             auth  
+org.freedesktop.NetworkManager.sleep-wake                         да    
+org.freedesktop.NetworkManager.wifi.scan                          да    
+org.freedesktop.NetworkManager.wifi.share.open                    да    
+org.freedesktop.NetworkManager.wifi.share.protected               да    
+
+===== DBUS GetPermissions =====
+a{ss} 17 "org.freedesktop.NetworkManager.checkpoint-rollback" "auth" "org.freedesktop.NetworkManager.enable-disable-connectivity-check" "yes" "org.freedesktop.NetworkManager.enable-disable-network" "yes" "org.freedesktop.NetworkManager.enable-disable-statistics" "yes" "org.freedesktop.NetworkManager.enable-disable-wifi" "yes" "org.freedesktop.NetworkManager.enable-disable-wimax" "yes" "org.freedesktop.NetworkManager.enable-disable-wwan" "yes" "org.freedesktop.NetworkManager.network-control" "yes" "org.freedesktop.NetworkManager.reload" "auth" "org.freedesktop.NetworkManager.settings.modify.global-dns" "auth" "org.freedesktop.NetworkManager.settings.modify.hostname" "auth" "org.freedesktop.NetworkManager.settings.modify.own" "yes" "org.freedesktop.NetworkManager.settings.modify.system" "auth" "org.freedesktop.NetworkManager.sleep-wake" "yes" "org.freedesktop.NetworkManager.wifi.scan" "yes" "org.freedesktop.NetworkManager.wifi.share.open" "yes" "org.freedesktop.NetworkManager.wifi.share.protected" "yes"

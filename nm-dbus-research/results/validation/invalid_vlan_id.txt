@@ -1,0 +1,1 @@
+Ошибка: GDBus.Error:org.freedesktop.NetworkManager.Settings.Connection.InvalidProperty: vlan.id: значение идентификатора VLAN должно располагаться в диапазоне 0-4094, но значение равно 4095

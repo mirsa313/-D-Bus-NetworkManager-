@@ -1,0 +1,96 @@
+===== OS =====
+NAME="ALT Workstation"
+VERSION="11.1"
+ID=altlinux
+VERSION_ID=11.1
+PRETTY_NAME="ALT Workstation 11.1 (Prometheus)"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:workstation:11.1"
+BUILD_ID="ALT Workstation 11.1"
+ALT_BRANCH_ID="p11"
+HOME_URL="https://basealt.ru/"
+BUG_REPORT_URL="https://bugs.altlinux.org/"
+DOCUMENTATION_URL="https://docs.altlinux.org/"
+SUPPORT_URL="https://support.basealt.ru/"
+LOGO=alt-distro-logo
+
+===== Kernel =====
+Linux alt 6.12.41-6.12-alt1 #1 SMP PREEMPT_DYNAMIC Fri Aug  1 16:25:14 UTC 2025 x86_64 GNU/Linux
+
+===== Packages =====
+NetworkManager-1.52.1-alt1.x86_64
+dbus-1.16.0-alt2.x86_64
+polkit-124-alt2.x86_64
+glib2-2.84.2-alt1.x86_64
+libgio-2.84.2-alt1.x86_64
+
+===== Services =====
+● NetworkManager.service - Network Manager
+     Loaded: loaded (/usr/lib/systemd/system/NetworkManager.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-05-18 06:59:05 MSK; 2min 12s ago
+       Docs: man:NetworkManager(8)
+    Process: 862 ExecStartPre=/usr/sbin/NetworkManager-prestart (code=exited, status=0/SUCCESS)
+   Main PID: 896 (NetworkManager)
+      Tasks: 4 (limit: 4672)
+     Memory: 11.3M (peak: 12.1M)
+        CPU: 1.261s
+     CGroup: /system.slice/NetworkManager.service
+             └─896 /usr/sbin/NetworkManager --no-daemon
+
+мая 18 06:59:06 alt NetworkManager[896]: <info>  [1779076746.9535] device (lo): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.0030] device (lo): Activation: successful, device activated.
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.2264] device (enp0s3): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.2271] device (enp0s3): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.2274] manager: NetworkManager state is now CONNECTED_SITE
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.2595] device (enp0s3): Activation: successful, device activated.
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.2633] manager: NetworkManager state is now CONNECTED_GLOBAL
+мая 18 06:59:07 alt NetworkManager[896]: <info>  [1779076747.2667] manager: startup complete
+мая 18 06:59:26 alt NetworkManager[896]: <info>  [1779076766.1743] agent-manager: agent[8264369527a338e6,:1.31/org.gnome.Shell.NetworkAgent/47]: agent registered
+мая 18 06:59:51 alt NetworkManager[896]: <info>  [1779076791.3073] agent-manager: agent[77196104e040f61b,:1.73/org.gnome.Shell.NetworkAgent/1000]: agent registered
+● dbus.service - D-Bus System Message Bus
+     Loaded: loaded (/usr/lib/systemd/system/dbus.service; static)
+     Active: active (running) since Mon 2026-05-18 06:59:03 MSK; 2min 14s ago
+TriggeredBy: ● dbus.socket
+       Docs: man:dbus-daemon(1)
+   Main PID: 748 (dbus-daemon)
+      Tasks: 1 (limit: 4672)
+     Memory: 6.5M (peak: 7.2M)
+        CPU: 4.093s
+     CGroup: /system.slice/dbus.service
+             └─748 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+
+мая 18 06:59:28 alt dbus-daemon[748]: [system] Successfully activated service 'org.freedesktop.realmd'
+мая 18 06:59:28 alt dbus-daemon[748]: [system] Activating via systemd: service name='net.reactivated.Fprint' unit='fprintd.service' requested by ':1.31' (uid=47 pid=2744 comm="/usr/bin/gnome-shell")
+мая 18 06:59:28 alt dbus-daemon[748]: [system] Successfully activated service 'net.hadess.PowerProfiles'
+мая 18 06:59:28 alt dbus-daemon[748]: [system] Successfully activated service 'net.reactivated.Fprint'
+мая 18 06:59:55 alt dbus-daemon[748]: [system] Activating via systemd: service name='org.freedesktop.fwupd' unit='fwupd.service' requested by ':1.93' (uid=1000 pid=3506 comm="/usr/bin/gnome-software --gapplication-service")
+мая 18 06:59:55 alt dbus-daemon[748]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.122' (uid=0 pid=4009 comm="/usr/libexec/fwupd/fwupd")
+мая 18 06:59:58 alt dbus-daemon[748]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.125' (uid=1000 pid=4031 comm="/usr/bin/gnome-calendar --gapplication-service")
+мая 18 06:59:58 alt dbus-daemon[748]: [system] Successfully activated service 'org.freedesktop.timedate1'
+мая 18 06:59:59 alt dbus-daemon[748]: [system] Successfully activated service 'org.freedesktop.fwupd'
+мая 18 07:00:20 alt dbus-daemon[748]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+● polkit.service - Authorization Manager
+     Loaded: loaded (/usr/lib/systemd/system/polkit.service; static)
+     Active: active (running) since Mon 2026-05-18 06:59:03 MSK; 2min 14s ago
+       Docs: man:polkit(8)
+   Main PID: 750 (polkitd)
+      Tasks: 4 (limit: 4672)
+     Memory: 7.4M (peak: 8.1M)
+        CPU: 3.551s
+     CGroup: /system.slice/polkit.service
+             └─750 /usr/libexec/polkit-1/polkitd --no-debug
+
+мая 18 06:59:02 alt systemd[1]: Starting polkit.service - Authorization Manager...
+мая 18 06:59:03 alt polkitd[750]: Started polkitd version 124
+мая 18 06:59:03 alt polkitd[750]: Loading rules from directory /etc/polkit-1/rules.d
+мая 18 06:59:03 alt polkitd[750]: Loading rules from directory /usr/share/polkit-1/rules.d
+мая 18 06:59:03 alt polkitd[750]: Finished loading, compiling and executing 8 rules
+мая 18 06:59:03 alt systemd[1]: Started polkit.service - Authorization Manager.
+мая 18 06:59:03 alt polkitd[750]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+мая 18 06:59:25 alt polkitd[750]: Registered Authentication Agent for unix-session:1 (system bus name :1.31 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale ru_RU.UTF-8)
+мая 18 06:59:51 alt polkitd[750]: Registered Authentication Agent for unix-session:3 (system bus name :1.73 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale ru_RU.UTF-8)
+мая 18 06:59:53 alt polkitd[750]: Unregistered Authentication Agent for unix-session:1 (system bus name :1.31, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale ru_RU.UTF-8) (disconnected from bus)
+
+===== D-Bus NetworkManager name =====
+:1.10                                  896 NetworkManager  root    :1.10         NetworkManager.service        -       -
+org.freedesktop.NetworkManager         896 NetworkManager  root    :1.10         NetworkManager.service        -       -

@@ -1,0 +1,122 @@
+node /org/freedesktop/NetworkManager {
+  interface org.freedesktop.DBus.Properties {
+    methods:
+      Get(in  s interface_name,
+          in  s property_name,
+          out v value);
+      GetAll(in  s interface_name,
+             out a{sv} properties);
+      Set(in  s interface_name,
+          in  s property_name,
+          in  v value);
+    signals:
+      PropertiesChanged(s interface_name,
+                        a{sv} changed_properties,
+                        as invalidated_properties);
+    properties:
+  };
+  interface org.freedesktop.DBus.Introspectable {
+    methods:
+      Introspect(out s xml_data);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.DBus.Peer {
+    methods:
+      Ping();
+      GetMachineId(out s machine_uuid);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.NetworkManager {
+    methods:
+      Reload(in  u flags);
+      GetDevices(out ao devices);
+      GetAllDevices(out ao devices);
+      GetDeviceByIpIface(in  s iface,
+                         out o device);
+      ActivateConnection(in  o connection,
+                         in  o device,
+                         in  o specific_object,
+                         out o active_connection);
+      AddAndActivateConnection(in  a{sa{sv}} connection,
+                               in  o device,
+                               in  o specific_object,
+                               out o path,
+                               out o active_connection);
+      AddAndActivateConnection2(in  a{sa{sv}} connection,
+                                in  o device,
+                                in  o specific_object,
+                                in  a{sv} options,
+                                out o path,
+                                out o active_connection,
+                                out a{sv} result);
+      DeactivateConnection(in  o active_connection);
+      Sleep(in  b sleep);
+      Enable(in  b enable);
+      GetPermissions(out a{ss} permissions);
+      SetLogging(in  s level,
+                 in  s domains);
+      GetLogging(out s level,
+                 out s domains);
+      CheckConnectivity(out u connectivity);
+      state(out u state);
+      CheckpointCreate(in  ao devices,
+                       in  u rollback_timeout,
+                       in  u flags,
+                       out o checkpoint);
+      CheckpointDestroy(in  o checkpoint);
+      CheckpointRollback(in  o checkpoint,
+                         out a{su} result);
+      CheckpointAdjustRollbackTimeout(in  o checkpoint,
+                                      in  u add_timeout);
+    signals:
+      CheckPermissions();
+      StateChanged(u state);
+      DeviceAdded(o device_path);
+      DeviceRemoved(o device_path);
+    properties:
+      readonly ao Devices = ['/org/freedesktop/NetworkManager/Devices/1', '/org/freedesktop/NetworkManager/Devices/2'];
+      readonly ao AllDevices = ['/org/freedesktop/NetworkManager/Devices/1', '/org/freedesktop/NetworkManager/Devices/2'];
+      readonly ao Checkpoints = [];
+      readonly b NetworkingEnabled = true;
+      readwrite b WirelessEnabled = true;
+      readonly b WirelessHardwareEnabled = true;
+      readwrite b WwanEnabled = true;
+      readonly b WwanHardwareEnabled = true;
+      @org.freedesktop.DBus.Deprecated("true")
+      readwrite b WimaxEnabled = false;
+      @org.freedesktop.DBus.Deprecated("true")
+      readonly b WimaxHardwareEnabled = false;
+      readonly u RadioFlags = 0;
+      readonly ao ActiveConnections = ['/org/freedesktop/NetworkManager/ActiveConnection/2', '/org/freedesktop/NetworkManager/ActiveConnection/1'];
+      readonly o PrimaryConnection = '/org/freedesktop/NetworkManager/ActiveConnection/2';
+      readonly s PrimaryConnectionType = '802-3-ethernet';
+      readonly u Metered = 4;
+      readonly o ActivatingConnection = '/';
+      readonly b Startup = false;
+      readonly s Version = '1.52.1';
+      readonly au VersionInfo = [78849, 1];
+      readonly au Capabilities = [1];
+      readonly u State = 70;
+      readonly u Connectivity = 4;
+      readonly b ConnectivityCheckAvailable = false;
+      readwrite b ConnectivityCheckEnabled = false;
+      readonly s ConnectivityCheckUri = '';
+      readwrite a{sv} GlobalDnsConfiguration = {};
+  };
+  node ActiveConnection {
+  };
+  node DnsManager {
+  };
+  node Settings {
+  };
+  node IP6Config {
+  };
+  node Devices {
+  };
+  node IP4Config {
+  };
+  node AgentManager {
+  };
+};

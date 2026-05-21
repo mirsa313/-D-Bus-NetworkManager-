@@ -1,0 +1,26 @@
+===== USER INFO =====
+root
+uid=0(root) gid=0(root) группы=0(root),1(bin),2(daemon),3(sys),4(adm),6(disk),10(wheel),19(proc)
+
+===== NMCLI GENERAL PERMISSIONS =====
+PERMISSION                                                        VALUE 
+org.freedesktop.NetworkManager.checkpoint-rollback                да    
+org.freedesktop.NetworkManager.enable-disable-connectivity-check  да    
+org.freedesktop.NetworkManager.enable-disable-network             да    
+org.freedesktop.NetworkManager.enable-disable-statistics          да    
+org.freedesktop.NetworkManager.enable-disable-wifi                да    
+org.freedesktop.NetworkManager.enable-disable-wimax               да    
+org.freedesktop.NetworkManager.enable-disable-wwan                да    
+org.freedesktop.NetworkManager.network-control                    да    
+org.freedesktop.NetworkManager.reload                             да    
+org.freedesktop.NetworkManager.settings.modify.global-dns         да    
+org.freedesktop.NetworkManager.settings.modify.hostname           да    
+org.freedesktop.NetworkManager.settings.modify.own                да    
+org.freedesktop.NetworkManager.settings.modify.system             да    
+org.freedesktop.NetworkManager.sleep-wake                         да    
+org.freedesktop.NetworkManager.wifi.scan                          да    
+org.freedesktop.NetworkManager.wifi.share.open                    да    
+org.freedesktop.NetworkManager.wifi.share.protected               да    
+
+===== DBUS GetPermissions =====
+a{ss} 17 "org.freedesktop.NetworkManager.checkpoint-rollback" "yes" "org.freedesktop.NetworkManager.enable-disable-connectivity-check" "yes" "org.freedesktop.NetworkManager.enable-disable-network" "yes" "org.freedesktop.NetworkManager.enable-disable-statistics" "yes" "org.freedesktop.NetworkManager.enable-disable-wifi" "yes" "org.freedesktop.NetworkManager.enable-disable-wimax" "yes" "org.freedesktop.NetworkManager.enable-disable-wwan" "yes" "org.freedesktop.NetworkManager.network-control" "yes" "org.freedesktop.NetworkManager.reload" "yes" "org.freedesktop.NetworkManager.settings.modify.global-dns" "yes" "org.freedesktop.NetworkManager.settings.modify.hostname" "yes" "org.freedesktop.NetworkManager.settings.modify.own" "yes" "org.freedesktop.NetworkManager.settings.modify.system" "yes" "org.freedesktop.NetworkManager.sleep-wake" "yes" "org.freedesktop.NetworkManager.wifi.scan" "yes" "org.freedesktop.NetworkManager.wifi.share.open" "yes" "org.freedesktop.NetworkManager.wifi.share.protected" "yes"

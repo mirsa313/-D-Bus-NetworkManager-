@@ -1,0 +1,224 @@
+===== /org/freedesktop/NetworkManager/Settings/1 =====
+node /org/freedesktop/NetworkManager/Settings/1 {
+  interface org.freedesktop.DBus.Properties {
+    methods:
+      Get(in  s interface_name,
+          in  s property_name,
+          out v value);
+      GetAll(in  s interface_name,
+             out a{sv} properties);
+      Set(in  s interface_name,
+          in  s property_name,
+          in  v value);
+    signals:
+      PropertiesChanged(s interface_name,
+                        a{sv} changed_properties,
+                        as invalidated_properties);
+    properties:
+  };
+  interface org.freedesktop.DBus.Introspectable {
+    methods:
+      Introspect(out s xml_data);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.DBus.Peer {
+    methods:
+      Ping();
+      GetMachineId(out s machine_uuid);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.NetworkManager.Settings.Connection {
+    methods:
+      Update(in  a{sa{sv}} properties);
+      UpdateUnsaved(in  a{sa{sv}} properties);
+      Delete();
+      GetSettings(out a{sa{sv}} settings);
+      GetSecrets(in  s setting_name,
+                 out a{sa{sv}} secrets);
+      ClearSecrets();
+      Save();
+      Update2(in  a{sa{sv}} settings,
+              in  u flags,
+              in  a{sv} args,
+              out a{sv} result);
+    signals:
+      Updated();
+      Removed();
+    properties:
+      readonly b Unsaved = false;
+      readonly u Flags = 0;
+      readonly s Filename = '';
+      readonly t VersionId = 2;
+  };
+};
+
+===== /org/freedesktop/NetworkManager/Settings/2 =====
+node /org/freedesktop/NetworkManager/Settings/2 {
+  interface org.freedesktop.DBus.Properties {
+    methods:
+      Get(in  s interface_name,
+          in  s property_name,
+          out v value);
+      GetAll(in  s interface_name,
+             out a{sv} properties);
+      Set(in  s interface_name,
+          in  s property_name,
+          in  v value);
+    signals:
+      PropertiesChanged(s interface_name,
+                        a{sv} changed_properties,
+                        as invalidated_properties);
+    properties:
+  };
+  interface org.freedesktop.DBus.Introspectable {
+    methods:
+      Introspect(out s xml_data);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.DBus.Peer {
+    methods:
+      Ping();
+      GetMachineId(out s machine_uuid);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.NetworkManager.Settings.Connection {
+    methods:
+      Update(in  a{sa{sv}} properties);
+      UpdateUnsaved(in  a{sa{sv}} properties);
+      Delete();
+      GetSettings(out a{sa{sv}} settings);
+      GetSecrets(in  s setting_name,
+                 out a{sa{sv}} secrets);
+      ClearSecrets();
+      Save();
+      Update2(in  a{sa{sv}} settings,
+              in  u flags,
+              in  a{sv} args,
+              out a{sv} result);
+    signals:
+      Updated();
+      Removed();
+    properties:
+      readonly b Unsaved = false;
+      readonly u Flags = 0;
+      readonly s Filename = '/etc/NetworkManager/system-connections/Проводное подключение 1.nmconnection';
+      readonly t VersionId = 2;
+  };
+};
+
+===== /org/freedesktop/NetworkManager/Settings/3 =====
+node /org/freedesktop/NetworkManager/Settings/3 {
+  interface org.freedesktop.DBus.Properties {
+    methods:
+      Get(in  s interface_name,
+          in  s property_name,
+          out v value);
+      GetAll(in  s interface_name,
+             out a{sv} properties);
+      Set(in  s interface_name,
+          in  s property_name,
+          in  v value);
+    signals:
+      PropertiesChanged(s interface_name,
+                        a{sv} changed_properties,
+                        as invalidated_properties);
+    properties:
+  };
+  interface org.freedesktop.DBus.Introspectable {
+    methods:
+      Introspect(out s xml_data);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.DBus.Peer {
+    methods:
+      Ping();
+      GetMachineId(out s machine_uuid);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.NetworkManager.Settings.Connection {
+    methods:
+      Update(in  a{sa{sv}} properties);
+      UpdateUnsaved(in  a{sa{sv}} properties);
+      Delete();
+      GetSettings(out a{sa{sv}} settings);
+      GetSecrets(in  s setting_name,
+                 out a{sa{sv}} secrets);
+      ClearSecrets();
+      Save();
+      Update2(in  a{sa{sv}} settings,
+              in  u flags,
+              in  a{sv} args,
+              out a{sv} result);
+    signals:
+      Updated();
+      Removed();
+    properties:
+      readonly b Unsaved = false;
+      readonly u Flags = 0;
+      readonly s Filename = '/etc/NetworkManager/system-connections/Профиль 1.nmconnection';
+      readonly t VersionId = 2;
+  };
+};
+
+===== /org/freedesktop/NetworkManager/Settings/4 =====
+node /org/freedesktop/NetworkManager/Settings/4 {
+  interface org.freedesktop.DBus.Properties {
+    methods:
+      Get(in  s interface_name,
+          in  s property_name,
+          out v value);
+      GetAll(in  s interface_name,
+             out a{sv} properties);
+      Set(in  s interface_name,
+          in  s property_name,
+          in  v value);
+    signals:
+      PropertiesChanged(s interface_name,
+                        a{sv} changed_properties,
+                        as invalidated_properties);
+    properties:
+  };
+  interface org.freedesktop.DBus.Introspectable {
+    methods:
+      Introspect(out s xml_data);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.DBus.Peer {
+    methods:
+      Ping();
+      GetMachineId(out s machine_uuid);
+    signals:
+    properties:
+  };
+  interface org.freedesktop.NetworkManager.Settings.Connection {
+    methods:
+      Update(in  a{sa{sv}} properties);
+      UpdateUnsaved(in  a{sa{sv}} properties);
+      Delete();
+      GetSettings(out a{sa{sv}} settings);
+      GetSecrets(in  s setting_name,
+                 out a{sa{sv}} secrets);
+      ClearSecrets();
+      Save();
+      Update2(in  a{sa{sv}} settings,
+              in  u flags,
+              in  a{sv} args,
+              out a{sv} result);
+    signals:
+      Updated();
+      Removed();
+    properties:
+      readonly b Unsaved = true;
+      readonly u Flags = 15;
+      readonly s Filename = '/run/NetworkManager/system-connections/lo.nmconnection';
+      readonly t VersionId = 2;
+  };
+};
+

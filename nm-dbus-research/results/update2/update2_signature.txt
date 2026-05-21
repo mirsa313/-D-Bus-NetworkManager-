@@ -1,0 +1,11 @@
+      ClearSecrets();
+      Save();
+      Update2(in  a{sa{sv}} settings,
+              in  u flags,
+              in  a{sv} args,
+              out a{sv} result);
+    signals:
+      Updated();
+      Removed();
+    properties:
+      readonly b Unsaved = false;
